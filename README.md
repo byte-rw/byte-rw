@@ -4,7 +4,7 @@
 **I am a Second year Computer Science (Cyber Security) student at the University of Kent.**
 Based in Canterbury, UK.
 
-Currently I am looking for a **Year in Industry placement for 2027/28** in cyber security or software.
+Currently I am looking for a **Year in Industry placement for 2027/28** in cyber security, software and IT.
 
 
 ## What I'm working on
