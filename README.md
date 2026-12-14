@@ -1,16 +1,33 @@
-## Hi there 👋
+[README.md](https://github.com/user-attachments/files/36344996/README.md)
+# Hello👋
 
-<!--
-**byte-rw/byte-rw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I am a Second year Computer Science (Cyber Security) student at the University of Kent.**
+Based in Canterbury, UK.
 
-Here are some ideas to get you started:
+Currently I am looking for a **Year in Industry placement for 2027/28** in cyber security or software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## What I'm working on
+
+- **Applying for placements:** Year in Industry roles for 2027/28
+- **Security projects:** an AI network scan reporter in Python, and a Kali Linux home lab for practice
+- **My website:** adding more projects and write-ups to [byterw.co.uk](https://byterw.co.uk/)
+
+---
+
+## Tools I use
+
+| | |
+|---|---|
+| **Languages** | `Python` `Java` `JavaScript` `HTML` `CSS` |
+| **Security** | `Nmap` `Kali Linux` `Metasploitable 2` `VirtualBox` |
+| **Editors** | `VS Code` `IntelliJ` `PyCharm` |
+| **Other** | `GitHub` `Linux` `Windows` `macOS` `Microsoft 365` |
+
+---
+
+## Get in touch
+
+- Website: [byterw.co.uk](https://byterw.co.uk/)
+- LinkedIn: [linkedin.com/in/rwats0n](https://www.linkedin.com/in/rwats0n/)
+- Email: byterw-inbox@hotmail.com
